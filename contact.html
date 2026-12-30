@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>訂購須知與聯絡我們｜府城食品 FUCHENG</title>
+  <script src="https://www.gstatic.com/antigravity/web/dev/tailwindcss.min.js"></script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="min-h-screen flex flex-col">
+  <div id="siteHeader"></div>
+
+  <main class="flex-1">
+    <section class="border-b border-[#E2D9CB] py-14">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 space-y-3">
+        <div class="text-xs font-semibold text-[#A63A24]">訂購須知・聯絡我們</div>
+        <h1 class="font-serif-tc text-3xl sm:text-4xl font-bold">訂購流程與聯絡府城食品</h1>
+        <p class="text-sm text-[#5C534A]">無論是零售滿額訂購、餐飲批發或客製化食品代工，皆可在此確認配送須知並送出需求。</p>
+      </div>
+    </section>
+
+    <!-- 訂購須知 3 重點 -->
+    <section class="py-12 border-b border-[#E2D9CB] bg-[#F2ECE1]/60">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 grid grid-cols-1 md:grid-cols-3 gap-6 text-sm">
+        <div class="bg-white rounded-xl border border-[#E2D9CB] p-6 space-y-2">
+          <div class="font-serif-tc font-bold text-lg text-[#A63A24]">滿額優惠</div>
+          <p class="text-[#5C534A] leading-relaxed">全館零售消費滿 <strong class="text-[#1E1916] tabular">$2,500</strong> 元，即享 <strong>95 折</strong> 優惠。團購與營業用大量採購另享專案報價。</p>
+        </div>
+        <div class="bg-white rounded-xl border border-[#E2D9CB] p-6 space-y-2">
+          <div class="font-serif-tc font-bold text-lg text-[#1E5641]">出貨與溫層配送</div>
+          <p class="text-[#5C534A] leading-relaxed">冷凍／冷藏商品皆以本公司配合之低溫宅配物流配送（恕不接受指定物流）；常溫商業滅菌商品可常溫寄送。</p>
+        </div>
+        <div class="bg-white rounded-xl border border-[#E2D9CB] p-6 space-y-2">
+          <div class="font-serif-tc font-bold text-lg text-[#1E1916]">收貨與保固提醒</div>
+          <p class="text-[#5C534A] leading-relaxed">食品屬消耗性商品，收到包裹後請立即確認包裝與溫層狀態；若有任何破損或失溫疑慮，請於 24 小時內致電聯繫。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 聯絡資訊 + 洽詢表單 -->
+    <section class="py-16">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 grid grid-cols-1 lg:grid-cols-12 gap-10">
+        <div class="lg:col-span-5 space-y-4">
+          <div class="bg-white rounded-2xl border border-[#E2D9CB] p-6 sm:p-8 space-y-4 text-sm">
+            <div>
+              <div class="font-serif-tc text-xl font-bold">府城事業有限公司</div>
+              <div class="text-xs text-[#5C534A] mt-0.5">Fu-Cheng Enterprise Company Limited</div>
+            </div>
+            <div class="space-y-2.5 text-[#5C534A] pt-2 border-t border-[#EFE8DC]">
+              <p><strong class="text-[#1E1916]">電話：</strong><a href="tel:0226890575" class="hover:text-[#A63A24] tabular">(02) 2689-0575</a></p>
+              <p><strong class="text-[#1E1916]">傳真：</strong><span class="tabular">(02) 2689-0576</span></p>
+              <p><strong class="text-[#1E1916]">信箱：</strong><a href="mailto:fucheng0226890575@gmail.com" class="hover:text-[#A63A24] break-all">fucheng0226890575@gmail.com</a></p>
+              <p><strong class="text-[#1E1916]">地址：</strong>新北市樹林區三俊街 65 巷 27-1 號 10 樓</p>
+              <p><strong class="text-[#1E1916]">工廠登記編號：</strong><span class="font-mono tabular">99-725771-00</span></p>
+              <p><strong class="text-[#1E1916]">食品業登錄字號：</strong><span class="font-mono tabular">F-180042214-00000-4</span></p>
+              <p><strong class="text-[#1E1916]">統一編號：</strong><span class="font-mono tabular">80042214</span></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7">
+          <form id="contactForm" class="bg-white rounded-2xl border border-[#E2D9CB] p-6 sm:p-8 space-y-5" novalidate>
+            <div class="font-serif-tc text-xl font-bold">線上訂購與洽詢表單</div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-xs font-medium mb-1.5">聯絡人姓名 *</label>
+                <input id="cName" type="text" required placeholder="例如：陳先生" class="w-full px-3.5 py-2.5 rounded-lg border border-[#D4C7B4] text-sm focus:outline-none focus:border-[#A63A24]" />
+              </div>
+              <div>
+                <label class="block text-xs font-medium mb-1.5">聯絡電話 *</label>
+                <input id="cPhone" type="tel" required placeholder="0912-345-678" class="w-full px-3.5 py-2.5 rounded-lg border border-[#D4C7B4] text-sm focus:outline-none focus:border-[#A63A24]" />
+              </div>
+              <div>
+                <label class="block text-xs font-medium mb-1.5">電子信箱</label>
+                <input id="cEmail" type="email" placeholder="name@example.com" class="w-full px-3.5 py-2.5 rounded-lg border border-[#D4C7B4] text-sm focus:outline-none focus:border-[#A63A24]" />
+              </div>
+              <div>
+                <label class="block text-xs font-medium mb-1.5">洽詢類型</label>
+                <select id="cType" class="w-full px-3.5 py-2.5 rounded-lg border border-[#D4C7B4] text-sm bg-white focus:outline-none focus:border-[#A63A24]">
+                  <option>零售訂購／團購</option>
+                  <option>營業用大包裝批發</option>
+                  <option>客製化食品代工／商業滅菌</option>
+                  <option>其他合作與諮詢</option>
+                </select>
+              </div>
+            </div>
+            <div>
+              <label class="block text-xs font-medium mb-1.5">訂購清單或需求說明 *</label>
+              <textarea id="cNote" rows="5" required placeholder="請輸入您的需求，或從右上角清單一鍵帶入..." class="w-full px-3.5 py-2.5 rounded-lg border border-[#D4C7B4] text-sm focus:outline-none focus:border-[#A63A24]"></textarea>
+            </div>
+            <div id="cFeedback" class="hidden text-sm rounded-lg px-4 py-3"></div>
+            <div class="flex flex-wrap items-center justify-between gap-3">
+              <button type="button" onclick="document.getElementById('cNote').value = fcCartToText() || document.getElementById('cNote').value" class="text-xs font-semibold text-[#A63A24] hover:underline cursor-pointer">
+                從清單帶入已選商品
+              </button>
+              <button type="submit" class="px-6 py-3 rounded-lg bg-[#A63A24] text-white text-sm font-medium hover:bg-[#852C1A] cursor-pointer">送出需求</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="siteFooter"></div>
+  <script src="app.js"></script>
+  <script>
+    renderSharedShell("contact");
+    if (new URLSearchParams(location.search).get("from") === "cart") {
+      const txt = fcCartToText();
+      if (txt) document.getElementById("cNote").value = txt;
+    }
+    document.getElementById("contactForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const name = document.getElementById("cName").value.trim();
+      const phone = document.getElementById("cPhone").value.trim();
+      const note = document.getElementById("cNote").value.trim();
+      const fb = document.getElementById("cFeedback");
+      if (!name || !phone || !note) {
+        fb.className = "text-sm rounded-lg px-4 py-3 bg-[#FDF2F2] text-[#9B1C1C] border border-[#F8B4B4]";
+        fb.textContent = "請填寫聯絡人姓名、聯絡電話與需求說明。";
+        return;
+      }
+      fb.className = "text-sm rounded-lg px-4 py-3 bg-[#E9F3EE] text-[#1E5641] border border-[#A7F3D0]";
+      fb.textContent = `感謝 ${name}！我們已收到您的訊息，專人將盡速與您聯繫（正式上線後將自動寄送至 fucheng0226890575@gmail.com）。`;
+    });
+  </script>
+</body>
+</html>

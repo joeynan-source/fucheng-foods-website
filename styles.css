@@ -1,0 +1,55 @@
+/* 府城食品 FUCHENG｜共用視覺系統（台南府城暖紙磚紅 × 食安深青綠） */
+:root {
+  --fc-paper: #FAF7F2;
+  --fc-surface: #FFFFFF;
+  --fc-warm: #F2ECE1;
+  --fc-ink: #1E1916;
+  --fc-muted: #5C534A;
+  --fc-line: #E2D9CB;
+  --fc-brick: #A63A24;
+  --fc-brick-dark: #852C1A;
+  --fc-jade: #1E5641;
+  --fc-jade-soft: #E9F3EE;
+  --fc-amber-soft: #FDF1E6;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--fc-paper);
+  color: var(--fc-ink);
+  font-family: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", -apple-system, BlinkMacSystemFont, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-serif-tc {
+  font-family: "Noto Serif TC", "Songti TC", "PMingLiU", Georgia, serif;
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+::selection {
+  background-color: var(--fc-brick);
+  color: #FFFFFF;
+}
+
+.drawer-backdrop {
+  transition: opacity 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.drawer-panel {
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.nav-active {
+  color: var(--fc-brick) !important;
+  font-weight: 600;
+}
+
+details summary::-webkit-details-marker {
+  display: none;
+}
